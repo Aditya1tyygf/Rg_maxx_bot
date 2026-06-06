@@ -10,7 +10,7 @@ import uvicorn
 
 # ========================= CONFIGURATIONS =========================
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "8271028373:AAF3DnEi9pXXS-kWRLbRQ9oHlR0Lw7GUG3k")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8016514201:AAFt2_ypL0HQAz9-gxgH4GgU8Y0C9GYrjTo")
 CHANNEL_URL = "https://t.me/your_channel"
 LOGO_IMAGE_URL = "https://picsum.photos/800/400"
 
